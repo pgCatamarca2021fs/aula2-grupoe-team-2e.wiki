@@ -8,7 +8,7 @@ Encuentros virtuales 2 veces por semana para repartir tareas y despejar nuestras
 * En sección ISSUES dar de alta todas las Historias de Usuarios (US) con nomenclatura #US01 #TK01 y asignarlas a un SPRINT (Milestones).
 * Crear la landing Page.
 ## *Duración*
- Inicio: 6 de diciembre - Fin: 22 de Diciembre
+ Inicio: 6 de diciembre - Fin: 29 de Diciembre
 
 # *Sprints 1*
 ### *Review*
@@ -21,7 +21,7 @@ Maquetaciones principales:
 * Login de usuario.
 * Dashboard.
 ## *Duración*
- Inicio: 12 de enero - Fin: 26 de enero
+ Inicio: 10 de enero - Fin: 19 de enero
 
 # *Sprints 2*
 ### *Review*
@@ -35,7 +35,7 @@ Incremento al producto, definición del backend
 * Dashboard con módulos planteados.
 * Los formularios deberán tener estilos semánticos que provee Bootstrap y validaciones en TypeScript. Ejemplo: campos requeridos, formato de datos (mail, longitud cadena, numérico). Emplear los input type adecuados en cada campo.
 ## *Duración*
- Inicio: 24 de enero - Fin: 28 de febrero
+ Inicio: 20 de enero - Fin: 20 de febrero
 
 # *Sprints 3*
 ### *Review*
@@ -49,4 +49,16 @@ Incremento al producto, definición del backend
 * Dashboard con módulos planteados.
 * Los formularios deberán tener estilos semánticos que provee Bootstrap y validaciones en TypeScript. Ejemplo: campos requeridos, formato de datos (mail, longitud cadena, numérico). Emplear los input type adecuados en cada campo.
 ## *Duración*
- Inicio: 02 de marzo - Fin: 23 de marzo
+ Inicio: 21 de febrero - Fin: 14 de marzo
+
+# *Sprints 4*
+### *Review*
+Se conpletáron tareas pendientes del sprint anterior.
+Proyecto actualizado en GitHub para presentación.
+Se demoró una semana más de lo estipulado para completar funcionalidad del sitio web.
+## *Exigencias*
+* Funcionalidades completas front/back
+* Sitio publicado en Servidor Remoto
+* Proyecto actualizado en GitHub como respaldo.
+## *Duración*
+ Inicio: 15 de marzo - Fin: 23 de marzo
